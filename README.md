@@ -37,6 +37,6 @@ The approach emphasizes **statistical data analysis** over complex "black box" m
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/Ames-Housing-Price-Prediction.git](https://github.com/JessieWang626/Ames-Housing-Price-Prediction.git)
+   git clone [https://github.com/JessieWang626/Ames-Housing-Price-Prediction.git](https://github.com/JessieWang626/Ames-Housing-Price-Prediction.git)
 
 pip install -r requirements.txt
